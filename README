@@ -1,0 +1,36 @@
+# Personal Portfolio Website
+
+A sleek, responsive, single-page developer portfolio built to showcase machine learning engineering work, LLM projects, and technical experience. Designed with zero external build dependencies for fast loading and effortless deployment.
+
+## Features
+
+- **Dark & Light Mode Toggle:** Smooth theme switching with automatic browser persistence via `localStorage` and system preference detection.
+- **Responsive Design:** Adapts cleanly across desktop, tablet, and mobile viewports.
+- **Structured Showcase Sections:**
+  - **Hero & Profile:** Introduction with a dedicated profile image frame and quick-action CTAs.
+  - **Experience:** Detailed timeline highlighting ML Engineering internship work and measurable outcomes.
+  - **Featured Projects:** Case-study cards detailing architecture, validation rigor, and tech stacks.
+  - **Skills & Education:** Categorized technical stack, academic background, and certifications.
+  - **Contact & Socials:** Direct email link, copy-to-clipboard functionality, and social profile links.
+- **Zero-Dependency Setup:** Self-contained HTML, CSS, and vanilla JavaScript—no bundlers or frameworks required.
+
+## Tech Stack
+
+- **Markup:** Semantic HTML5
+- **Styling:** CSS3 (Custom Properties / CSS Variables, Flexbox, CSS Grid)
+- **Interactivity:** Vanilla JavaScript (ES6+)
+- **Typography & Icons:** Google Fonts (`Inter` & `JetBrains Mono`) & inline SVG icons
+
+
+## Deployment
+
+Since this is a static site, you can host it for free in minutes:
+
+### GitHub Pages
+1. Push `index.html` (and your profile photo) to a public GitHub repository.
+2. Go to **Settings → Pages**.
+3. Under **Build and deployment**, select **Deploy from a branch**, choose `main` (root), and click **Save**.
+
+### Vercel / Netlify
+1. Drag and drop your project folder directly into the [Netlify Drop](https://app.netlify.com/drop) dashboard, or import your GitHub repository into Vercel.
+
